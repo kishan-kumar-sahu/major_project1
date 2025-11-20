@@ -1,0 +1,23 @@
+
+
+ <% if( messagesSuccess && messagesSuccess.length) { %>
+
+    <div class="alert alert-success   alert-dismissible fade show mt-3" role="alert" >
+<%= messagesSuccess %>
+
+<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+  
+  <% } %>
+
+  
+ <% if( errormessage && errormessage.length ) { %>
+
+    <div class="alert alert-danger   alert-dismissible fade show mt-3" role="alert" >
+<%=errormessage %>
+
+<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+  
+  <% } %>
+

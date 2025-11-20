@@ -1,0 +1,185 @@
+body{
+     
+   display: flex;
+   min-height: 100vh;
+   flex-direction: column;
+}
+
+.container{
+     flex: 1;
+}
+
+/*   navbar */
+
+.navbar{
+ height: 5rem;
+background-color: white;
+
+}
+
+.fa-compass{
+  color: #fe444d;
+   font-size: 2rem;
+}
+
+/* importtant karne se bootstrap bydefault color set karta hai ham us color par custom color dene ke liye */
+.nav-link {
+    color: #222222  !important;
+}
+
+
+   /* footer */
+
+   .f-info-links a{
+
+     text-decoration: none;
+
+     color:#222222;
+   }
+
+.f-info-links a :hover{
+text-decoration: underline;
+   }
+.f-info{
+     background-color: #ebebeb;
+    display: flex;
+     height: 8rem;
+      flex-wrap: wrap;
+       justify-content: center;
+        align-items:space-evenly;
+          text-align: center;
+}
+
+.f-info-links{
+    width:  100%;
+   display: flex;
+   align-items: center;
+    justify-content: center;
+
+}
+
+.f-info-socials {
+     margin-top: 4px;
+        width: 100%;
+   display: flex;
+   align-items: center;
+    justify-content: center;
+
+    
+}
+.f-info-brand{
+    
+        width: 100%;
+   display: flex;
+   align-items: center;
+    justify-content: center;  
+}
+.f-info-socials i{
+   font-size: 1.2rem;
+ margin-right: 4px;
+    
+}
+
+
+
+
+
+
+
+
+
+ .listing-card{
+   border:  none !important;
+    margin-bottom: 2rem;
+
+    margin: 13px  !important;
+    
+    
+}
+
+.card-img-top{
+   border-radius: 2rem !important;
+
+   width: 100% !important;
+
+   padding: 9px  !important;
+}   
+
+.listing-link{
+    text-decoration: none;
+}
+.card-img-overlay{
+   opacity: 0;
+}
+
+.card-img-overlay :hover{
+ opacity: 0.2;
+ background-color: white;
+}
+
+
+
+/* edit page */
+
+.edit-btn{
+    background-color: #fe444d;
+
+   width: 80px;
+    border-radius: 9px;
+}
+
+   /*  show pages */
+.kis-btn{
+   background-color: #fe444d;
+
+   width: 80px;
+    border-radius: 9px;
+}
+
+
+.delete-btn{
+     
+
+   width: 80px;
+    border-radius: 9px; 
+}
+
+.title-name {
+    width:100%;
+     /* background-color: #fe444d; */
+     
+}
+
+.card img{
+   height:  300px  !important;
+}
+
+.form-btn{
+   display: flex;
+  margin-left: 187px;
+  margin-bottom: 18px;
+}
+
+
+.loginbtn{
+margin-right: 16px;
+ 
+}
+
+.login-container{
+    width: 30%;
+    display: flex;
+    /* background-color: #fe444d; */
+      margin-right: 16px;
+}
+
+.tax-toggle{
+   
+  border-radius: 2px solid black ;
+}
+
+.navbar-seach{
+
+
+background-color:white;
+}

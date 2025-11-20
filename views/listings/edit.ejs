@@ -1,0 +1,119 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit pages</title>
+</head> -->
+
+<% layout("/layouts/boilerplate") %>
+<!-- <body>
+     <h1> edit page</h1>
+ 
+
+ <form   action="/listings/<%= listing._id %>?_method=PUT" method="POST"   >
+<input type="text"   name="title" value="<%= listing.title %>" required></input> <br> <br>
+
+   <textarea name="description"><%= listing.description %></textarea> <br><br>
+
+    <input type="text" name="image" value="<%= listing.image.url %>">  <br> <br>
+
+
+
+
+       <input type="text"  name="price"    value="<%= listing.price %>"/> <br> <br>
+
+        <input type="text" name="location"   value="<%= listing.location %>"> <br> <br>
+
+         <input type="text"  name="country"  value="<%= listing.country %>">  <br> <br>
+          
+          <button type="submit">Submit</button>
+   </form>
+
+</body> -->
+<!-- </html> -->
+
+
+
+
+
+
+
+<!-- another -->
+
+ <div class="row">
+    <div class="col-8 offset-2">
+
+      <h1> edit page</h1>
+ <form  action="/listings/<%= listing._id %>?_method=PUT" method="POST" class="needs-validation" novalidate  enctype="multipart/form-data">
+
+
+  <div>
+     <label for="title" class="form-label">Title</label>
+    <input class="form-control" type="text"   name="title"  value="<%= listing.title %>"  required></input> 
+    
+        <div class="valid-feedback">  Looks good! </div>
+  </div>
+
+    <div>
+     <label for="description" class="form-label">Description</label>
+     <textarea class="form-control" name="description" required><%= listing.description %></textarea> 
+      <div class="invalid-feedback"> description shoul be valid </div>
+  </div>
+
+
+  <div>
+  <div> original image</div>
+      <img  style="height: 200px; width: 300px;  margin: 10px 0px 10px 0px;"      src="<%= listing.image.url %>" alt="" srcset="">
+
+  </div>
+
+    <div>
+     <label for="image" class="form-label">Image</label>
+    <input class="form-control" type="file"   name="image" value="<%= listing.image.url %>" required ></input> 
+         <div class="invalid-feedback">image shoul be valid </div>
+  </div>
+
+
+    <div class="row">
+ <div class="col-md-4">
+     <label for="price" class="form-label">Price</label>
+    <input class="form-control" type="text"   name="price" value="<%= listing.price%>" required></input> 
+        <div class="invalid-feedback"> price shoul be valid </div>
+  </div>
+    <div class="col-md-8">
+     <label for="country" class="form-label">Country</label>
+    <input class="form-control" type="text"   name="country" value="<%= listing.country %>" readonly></input> 
+    
+        <div class="invalid-feedback"> countryshoul be valid </div>
+  </div>
+
+    </div>
+    <!-- <div>
+     <label for="price" class="form-label">Price</label>
+    <input class="form-control" type="text"   name="price" value="<%= listing.price%>" ></input> 
+    
+  </div>
+    <div>
+     <label for="country" class="form-label">Country</label>
+    <input class="form-control" type="text"   name="country" value="<%= listing.country %>" ></input> 
+    
+  </div> -->
+
+    <div>
+     <label for="location" class="form-label">Location</label>
+    <input class="form-control" type="text"   name="location" value="<%= listing.location %>" required></input> 
+          <div class="invalid-feedback"> location shoul be valid </div>
+  </div>
+
+ 
+   <br>
+   <button type="submit " class="edit-btn">Submit</button>
+   
+ </form>
+        <br>
+    </div>
+ </div>
+         
+
+

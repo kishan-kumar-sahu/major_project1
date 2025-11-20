@@ -1,0 +1,131 @@
+<% layout("/layouts/boilerplate") %>
+<!-- <body>
+     <h1>  Create Listings</h1>
+   <form method="POST" action="/listings">
+       
+
+
+      <input type="text" placeholder=" enter the  title"  name="title"> <br> <br>
+       
+      <input type="text" placeholder=" enter the description" name="description"> <br> <br>
+       <input type="text" placeholder=" enter the image" name="image"> <br> <br>
+       <input type="text" placeholder=" enter the price"  name="price"> <br> <br>
+        <input type="text" placeholder=" enter the location" name="location"> <br> <br>
+         <input type="text" placeholder=" enter the country" name="country">  <br> <br>
+          <button type="submit">Submit</button>
+   </form>
+</body> -->
+
+<br />
+
+<div class="row"   >
+  <div class="col-8 offset-2">
+    <h1>Create Listings</h1>
+    <form method="POST" action="/listings" class="needs-validation" novalidate  enctype="multipart/form-data" >
+      <div>
+        <label for="title" class="form-label">Title</label>
+        <input
+          type="text"
+          placeholder=" enter the  title"
+          class="form-control"
+          name="title"
+           required
+        />
+
+         <div class="valid-feedback"> Looks good!</div>
+      </div>
+
+      <div>
+        <label for="description" class="form-label">Description</label>
+        <textarea
+        
+          placeholder=" enter the  description"
+          class="form-control"
+          name="description"
+          required
+        >
+        </textarea>
+
+        <div  class="invalid-feedback"> description should be valid</div>
+      </div>
+
+      <!-- <div>
+        <label for="image" class="form-label">Image</label>
+
+        <input
+          type="text"
+          placeholder=" enter the  Url/Link"
+          class="form-control"
+          name="image"
+           required
+        />
+         <div  class="invalid-feedback">image should be valid</div>
+      </div> -->
+
+
+<div>
+ <label for="image" class="form-label"> Upload Image</label>
+
+        <input
+          type="file"
+          placeholder=" enter the  Url/Link"
+          class="form-control"
+          name="image"
+           required
+        />
+         <div  class="invalid-feedback">image should be valid</div>
+      </div>
+
+
+
+
+
+      <div class="row">
+        <div class="col-md-4">
+          <label for="price" class="form-label">Price</label>
+
+          <input
+            type="number"
+            placeholder=" enter the  price"
+            class="form-control"
+            name="price"
+             required
+          />
+              <div  class="invalid-feedback">price should be valid</div>
+        </div>
+
+        <div class="col-md-8">
+          <label for="country" class="form-label">Country</label>
+
+          <input
+            type="text"
+            placeholder=" enter the  country"
+            class="form-control"
+            name="country"
+             required
+          />
+
+           <div  class="invalid-feedback">country should be valid</div>
+        </div>
+      </div>
+
+      <div>
+        <label for="location" class="form-label">Location</label>
+
+        <input
+          type="text"
+          placeholder=" enter the  location"
+          class="form-control"
+          name="location"
+           required
+        />
+
+         <div  class="invalid-feedback">location should be valid</div>
+      </div>
+
+      <br />
+      <button type="submit" class="btn btn-primary">Submit</button> <br />
+      <br />
+    </form>
+  </div>
+</div>
