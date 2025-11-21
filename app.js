@@ -118,9 +118,9 @@ app.set("views", path.join(__dirname,"views"))
 
 
 
- app.get("/",(req,res)=>{
-    res.send("hi i a kishan kumar sahu")
-})
+//  app.get("/",(req,res)=>{
+//     res.send("hi i a kishan kumar sahu")
+// })
 
 
 
